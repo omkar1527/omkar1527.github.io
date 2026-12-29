@@ -11,10 +11,12 @@
 <meta property="og:type" content="website">
 <title>Omkar Papade — Software Developer</title>
 <link rel="canonical" href="https://omkar1527.github.io/">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23c1fb69'/%3E%3Cpath d='M6 23L14 9H20L12 23ZM16 23L24 9H28L20 23Z'/%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%2360a5fa'/%3E%3Cpath d='M6 23L14 9H20L12 23ZM16 23L24 9H28L20 23Z'/%3E%3C/svg%3E">
 <style>
-:root{color-scheme:dark;--bg:#0c0f10;--ink:#f6f7f4;--soft:#b0b9b8;--line:#2a3031;--card:#14191a;--lime:#c1fb69;--accent:var(--lime);--mono:'SFMono-Regular',Consolas,'Liberation Mono',monospace}
-:root.light{color-scheme:light;--bg:#f7faf5;--ink:#101913;--card:#fff;--soft:#4c5953;--line:#d7dfd5;--accent:#386509}
+:root{color-scheme:dark;--bg:#0c0f10;--ink:#f8fafc;--soft:#cbd5e1;--line:#29333f;--card:#141a21;--tone:#60a5fa;--accent:var(--tone);--glow:#28558d;--edge:#0e1c2e;--device:#101d31;--mono:'SFMono-Regular',Consolas,'Liberation Mono',monospace}
+[data-theme="lavender"]{--bg:#101019;--ink:#fafaff;--card:#1b1929;--soft:#b8b8cb;--line:#353149;--tone:#c4b5fd;--glow:#594783;--edge:#201c33;--device:#1a172a}
+[data-theme="gold"]{--bg:#101010;--ink:#fafafa;--card:#1d1b17;--soft:#bdbdbd;--line:#40392c;--tone:#e8c47c;--glow:#725931;--edge:#241f17;--device:#201d18}
+[data-theme="ivory"]{color-scheme:light;--bg:#fcfaf4;--ink:#0d3044;--card:#ffffff;--soft:#455f6c;--line:#ccdbe1;--accent:#006591;--tone:#83d7fa;--glow:#80bfd4;--edge:#d9edf1;--device:#102e41}
 *{box-sizing:border-box}
 body,h1,h2,h3,p,figure{margin:0}
 body{background:var(--bg);color:var(--ink);font:16px/1.6 Arial,Helvetica,sans-serif}
@@ -30,8 +32,11 @@ header{height:88px;border-bottom:1px solid var(--line)}
 .brand{gap:12px;font-size:20px;font-weight:700;letter-spacing:-.85px}
 .brand svg{color:var(--accent)}
 nav{font-size:15px;gap:36px;color:var(--soft)}
-#mode{display:grid;place-items:center;border:1px solid var(--line);border-radius:50%;width:40px;height:40px}
-#mode:hover{color:var(--accent)}
+ .palette{position:relative;flex:none}
+.palette:before{content:"";position:absolute;top:50%;left:13px;transform:translateY(-50%);width:11px;height:11px;border-radius:50%;background:var(--accent);pointer-events:none}
+.palette:after{content:"";position:absolute;right:15px;top:41%;width:6px;height:6px;border:solid currentColor;border-width:0 1.5px 1.5px 0;transform:rotate(45deg);pointer-events:none}
+#theme{appearance:none;cursor:pointer;background:var(--card);border:1px solid var(--line);border-radius:24px;padding:0 32px;color:var(--ink);height:44px;font:600 14px Arial}
+#theme:hover{border-color:var(--accent)}
 .hero{display:grid;grid-template-columns:1.1fr 1fr;align-items:center;gap:5%;padding:40px 0 38px}
 .kicker,small,figcaption{font:600 12px/1.6 var(--mono);letter-spacing:.095em;text-transform:uppercase;color:var(--accent)}
 .kicker{display:flex;align-items:center;gap:12px}
@@ -46,8 +51,8 @@ p,.location,footer{color:var(--soft)}
 .lead strong{color:var(--ink);font-weight:500}
 .actions{margin:32px 0;gap:14px;flex-wrap:wrap}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:14px;padding:14px 22px;border:1px solid var(--line);border-radius:12px;color:var(--ink);font-size:15px;font-weight:600}
-.primary,.primary:hover{background:var(--lime);color:#101609;border-color:transparent}
-.primary:hover{background:#d4ff96}
+.primary,.primary:hover{background:var(--tone);color:#10141b;border-color:transparent}
+.primary:hover{background:#90c2ff}
 .location{display:flex;align-items:center;gap:9px;font-size:14px}
 .location time{font:13px var(--mono)}
 figure{position:relative;isolation:isolate;display:grid;place-items:center;min-height:576px;background:radial-gradient(ellipse at 45% 50%,#465b32 0%,#233020 43%,#131a18 75%);border:1px solid #303b2f;border-radius:30px;overflow:hidden;color:#fff;color-scheme:dark}
@@ -57,18 +62,18 @@ figure:before{content:'';position:absolute;inset:0;z-index:-2;background-image:l
 .status{font-size:11px;font-weight:bold;padding:0 7px;letter-spacing:-.2px}
 .status i{width:73px;height:18px;background:#050505;border-radius:16px}
 .phonehead{margin:20px 0 14px;font-size:18px;font-weight:bold;letter-spacing:-.6px}
-.avatar{border-radius:50%;background:#30363b;color:var(--lime);display:grid;place-items:center;width:30px;height:30px;font-size:12px}
-#detail{background:var(--lime);color:#14220b;border-radius:16px;padding:15px;position:relative;overflow:hidden;isolation:isolate;min-height:151px}
+.avatar{border-radius:50%;background:#30363b;color:var(--tone);display:grid;place-items:center;width:30px;height:30px;font-size:12px}
+#detail{background:var(--tone);color:#10141b;border-radius:16px;padding:15px;position:relative;overflow:hidden;isolation:isolate;min-height:151px}
 #detail:after{content:"";position:absolute;width:112px;height:112px;right:-60px;top:-74px;border-radius:50%;box-shadow:0 0 0 10px #283d1214,0 0 0 22px #283d1214,0 0 0 34px #283d1214;z-index:-1}
 #count{font:bold 12px var(--mono)}
 #topic{display:block;font-size:24px;letter-spacing:-1px;margin:7px 0}
 #copy{font:14px/1.36 Arial,sans-serif}
 .choices{display:grid;gap:3px;margin-top:10px}
 .choices button{display:flex;align-items:center;gap:11px;border-radius:10px;min-height:42px;color:#e5ebe6;padding:8px 11px;font:bold 14px Arial}
-.choices svg{width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linejoin:round;stroke-linecap:round;color:var(--lime)}
+.choices svg{width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linejoin:round;stroke-linecap:round;color:var(--tone)}
 .choices button:after{content:"›";margin-left:auto;color:#9da79f;font-size:18px}
-.choices button:hover{background:#282e2b}
-.choices button[aria-pressed=true]{background:#303e29;color:var(--lime)}
+.choices button:hover{background:#303439}
+.choices button[aria-pressed=true]{background:#253247;color:var(--tone)}
 .choices [aria-pressed=true]:after{content:"✓";color:inherit;font-size:14px}
 .choices button:focus-visible{outline:2px solid white}
 .bar{margin:16px auto 0;height:3px;width:74px;border-radius:5px;background:#ddd}
@@ -95,9 +100,9 @@ footer{padding:26px 0;font-size:14px;border-top:1px solid var(--line)}
 
 /* The phone and web layouts share the same skill descriptions and controls. */
 figure{grid-template-columns:100%;container-type:inline-size;min-height:652px;padding-bottom:62px}
-.viewbar{display:flex;align-items:center;gap:4px;position:absolute;bottom:36px;padding:4px;border-radius:24px;background:#0b100ef5;border:1px solid #424c42}
+.viewbar{display:flex;align-items:center;gap:4px;position:absolute;bottom:36px;padding:4px;border-radius:24px;background:#0b0f14f5;border:1px solid #444851}
 .viewbar button{display:flex;align-items:center;justify-content:center;gap:7px;font-size:13px;font-weight:600;color:#e7eee9;padding:7px 14px;border-radius:24px;min-height:34px}
-.viewbar button[aria-pressed=true]{background:var(--lime);color:#111911}
+.viewbar button[aria-pressed=true]{background:var(--tone);color:#10141b}
 .viewbar #rotation{width:36px;padding:0}
 .viewbar svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.7}
 #rotation svg{fill:currentColor;stroke:none}
@@ -160,6 +165,20 @@ figcaption{bottom:10px}
 #demo-note{margin:10px auto 0;max-width:52ch;font-size:13px;line-height:1.45;text-align:center}
 .personal-note{font-size:14px;padding:0 0 20px}
 @media print{.showcase{display:none}}
+:root figure{background:radial-gradient(ellipse at 45% 50%,var(--glow),var(--edge) 76%);border-color:var(--line)}
+:root .ring{border-color:#ffffff38;box-shadow:0 0 0 38px #ffffff10,0 0 0 78px #ffffff0d}
+:root .phone{background:var(--device)}
+:root .choices button[aria-pressed=true]{background:color-mix(in srgb,var(--device),var(--tone) 15%)}
+:root .primary:hover{background:color-mix(in srgb,var(--tone),white 25%)}
+[data-theme="ivory"] .primary{background:var(--accent);color:white}
+[data-theme="ivory"] .primary:hover{background:#004f75}
+[data-theme="ivory"] figcaption{color:#163b52}
+figure :focus-visible{outline-color:var(--tone)}
+@media(max-width:940px){header{height:auto;flex-wrap:wrap;padding:16px 0;gap:12px}nav{order:3;width:100%;justify-content:space-between}}
+@media(max-width:410px){.brand{font-size:16px;gap:5px}.brand svg{width:24px}#theme{font-size:13px;padding:0 24px}.palette:before{left:8px;width:9px;height:9px}.palette:after{right:10px}}
+@media(max-width:345px){header{gap:7px}.brand{font-size:15px}nav{gap:5px;font-size:12px}}
+@media(prefers-reduced-motion:no-preference){.choices button{transition:background-color .25s,color .25s}}
+@media(max-width:365px){.brand svg{display:none}.brand{font-size:15px}#theme{font-size:12px}}
 </style>
 </head>
 <body id="top">
@@ -167,7 +186,9 @@ figcaption{bottom:10px}
 <header class="wrap">
 <a class="brand" href="#top"><svg width="34" height="32" viewBox="0 0 34 32" fill="currentColor" aria-hidden="true"><path d="M0 27 13 5H21L8 27ZM13 27 26 5H34L21 27Z"/></svg>Omkar Papade</a>
 <nav aria-label="Main"><a href="#work">Work</a><a href="#career">Career</a><a href="#credentials">Credentials</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
-<button id="mode" aria-label="Light mode" aria-pressed="false" title="Switch light and dark mode"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg></button>
+<label class="palette"><select id="theme" aria-label="Portfolio color theme">
+<option value="electric">Electric Blue</option><option value="lavender">Soft Lavender</option><option value="gold">Champagne Gold</option><option value="ivory">Ivory Ocean</option>
+</select></label>
 </header>
 <main class="wrap" id="main">
 <section class="hero">
@@ -196,10 +217,10 @@ figcaption{bottom:10px}
 <div class="viewbar" role="group" aria-label="Screen layout">
 <button id="mobile" aria-pressed="true"><svg viewBox="0 0 20 20" aria-hidden="true"><rect x="5" y="1" width="10" height="18" rx="2"/><path d="M8 16h4"/></svg>Mobile</button>
 <button id="web" aria-pressed="false"><svg viewBox="0 0 20 20" aria-hidden="true"><rect x="1" y="3" width="18" height="12" rx="2"/><path d="M10 15v3m-5 0h10"/></svg>Web</button>
-<button id="rotation" aria-label="Pause automatic switching"><svg viewBox="0 0 20 20" aria-hidden="true"><path class="pause" d="M5 3h4v14H5zm7 0h4v14h-4z"/><path class="play" d="M5 3 17 10 5 17Z"/></svg></button></div>
+<button id="rotation" aria-label="Pause automatic skill and screen switching"><svg viewBox="0 0 20 20" aria-hidden="true"><path class="pause" d="M5 3h4v14H5zm7 0h4v14h-4z"/><path class="play" d="M5 3 17 10 5 17Z"/></svg></button></div>
 <figcaption>Personal portfolio · Skills in action</figcaption>
 </figure>
-<p id="demo-note">Select a skill to see how I use it.</p></div>
+<p id="demo-note">Select a skill or view to pause. Press play to resume.</p></div>
 </section>
 <section class="block" id="work">
 <small class="section-label"><span aria-hidden="true">01</span>Work at Oracle</small>
@@ -266,15 +287,21 @@ figcaption{bottom:10px}
 <footer class="wrap"><span>© Omkar Papade</span><button id="print">Print profile</button><a href="#top">Back to top ↑</a></footer>
 <script>
 const get=id=>document.getElementById(id);
-function mode(light){
- document.documentElement.classList.toggle('light',light);
- get('mode').setAttribute('aria-pressed',String(light));
+const themes=get('theme');
+function applyTheme(value){
+ themes.value=value;
+ if(!themes.value)themes.value='electric';
+ document.documentElement.dataset.theme=themes.value;
+ const icon=document.querySelector('link[rel="icon"]');
+ const color=getComputedStyle(document.documentElement).getPropertyValue('--accent').trim().slice(1);
+ icon.href=icon.href.replace(/%23[0-9a-f]{6}/i,'%23'+color);
 }
-try{mode(localStorage.getItem('op-light')==='true')}catch{}
-get('mode').onclick=()=>{
- const light=!document.documentElement.classList.contains('light');
- mode(light);
- try{localStorage.setItem('op-light',String(light))}catch{}
+let initialTheme='electric';
+try{initialTheme=localStorage.getItem('omkar-palette-v2')||'electric'}catch{}
+applyTheme(initialTheme);
+themes.onchange=()=>{
+ applyTheme(themes.value);
+ try{localStorage.setItem('omkar-palette-v2',themes.value)}catch{}
 };
 get('print').onclick=()=>window.print();
 const india=new Intl.DateTimeFormat('en-IN',{timeZone:'Asia/Kolkata',hour:'2-digit',minute:'2-digit'});
@@ -282,21 +309,31 @@ function clock(){get('clock').textContent='· '+india.format(new Date())+' IST'}
 clock();
 setInterval(clock,15000);
 const buttons=document.querySelectorAll('.choices button');
-buttons.forEach((button,index)=>button.onclick=()=>{
+let selected=0;
+function selectSkill(index){
+ selected=index;
+ const button=buttons[index];
  buttons.forEach(b=>b.setAttribute('aria-pressed',String(b===button)));
  get('count').textContent='0'+(index+1)+' / 05';
  get('topic').textContent=button.querySelector('span').textContent;
  get('copy').textContent=button.dataset.copy;
- schedule();
+}
+buttons.forEach((button,index)=>button.onclick=()=>{
+ pause();
+ selectSkill(index);
 });
 const demo=document.querySelector('figure');
 const reduced=matchMedia('(prefers-reduced-motion: reduce)');
 let running=!reduced.matches, timer;
 function schedule(){
  clearInterval(timer);
- get('rotation').setAttribute('aria-label',running?'Pause automatic switching':'Start automatic switching');
+ get('rotation').setAttribute('aria-label',running?'Pause automatic skill and screen switching':'Start automatic skill and screen switching');
  get('rotation').title=get('rotation').getAttribute('aria-label');
- if(running&&!document.hidden)timer=setInterval(()=>screenView(!demo.classList.contains('web')),6000);
+ get('detail').setAttribute('aria-live',running?'off':'polite');
+ if(running&&!document.hidden)timer=setInterval(()=>{
+  selectSkill((selected+1)%buttons.length);
+  screenView(!demo.classList.contains('web'));
+ },6000);
 }
 function screenView(web){
  demo.classList.toggle('web',web);
