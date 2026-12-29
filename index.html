@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="referrer" content="no-referrer">
-<meta name="description" content="Omkar Papade, a software developer in Pune focused on web and mobile interfaces. Explore a personal study tracker demo, skills and education.">
+<meta name="description" content="Omkar Papade, a software developer in Pune focused on web and mobile interfaces. Explore my frontend, backend, database and mobile work, education and credentials.">
 <meta property="og:title" content="Omkar Papade | Software Developer">
-<meta property="og:description" content="Explore my software development experience, education and credentials, and try an independent study tracker demo.">
+<meta property="og:description" content="See how I adapt web and mobile experiences, from understanding requirements to customizing interfaces and application logic.">
 <meta property="og:url" content="https://omkar1527.github.io/">
 <meta property="og:type" content="website">
 <title>Omkar Papade — Software Developer</title>
@@ -58,27 +58,21 @@ figure:before{content:'';position:absolute;inset:0;z-index:-2;background-image:l
 .status i{width:73px;height:18px;background:#050505;border-radius:16px}
 .phonehead{margin:20px 0 14px;font-size:18px;font-weight:bold;letter-spacing:-.6px}
 .avatar{border-radius:50%;background:#30363b;color:var(--lime);display:grid;place-items:center;width:30px;height:30px;font-size:12px}
-.balance{background:var(--lime);color:#14220b;padding:16px;border-radius:16px;position:relative;overflow:hidden}
-.balance:after{content:'';position:absolute;width:130px;height:130px;right:-94px;top:10px;border-radius:50%;box-shadow:0 0 0 10px #283d1214,0 0 0 22px #283d1214,0 0 0 34px #283d1214;transform:skew(-22deg)}
-.phone label,.balance div{font-size:12px;font-weight:600}
-.balance strong{display:block;font-size:27px;letter-spacing:-1px;margin:6px 0 21px}
-.balance span{font:12px var(--mono)}
-.chartbox{margin:18px 0 12px}
-.chartbox .row{gap:4px}
-#compact{display:none}.chartbox b{font-size:14px}
-.switch{background:#303638;border-radius:8px;padding:3px;display:flex}
-.switch button{border-radius:6px;font-size:11px;font-weight:bold;padding:7px 10px;color:#dde2de}
-.switch [aria-pressed=true]{background:var(--lime);color:#151a12}
-.chart{width:100%;margin:10px 0 0}
-.legend{justify-content:space-between;font-size:10px;color:#bec5c3;gap:0}
-.tx{font-size:12px;padding-top:12px;border-top:1px solid #34393b;gap:8px}
-.tx b{margin-left:auto}
-.tx svg{background:#303638;padding:6px;border-radius:10px;color:var(--lime)}
+#detail{background:var(--lime);color:#14220b;border-radius:16px;padding:15px;position:relative;overflow:hidden;isolation:isolate;min-height:151px}
+#detail:after{content:"";position:absolute;width:112px;height:112px;right:-60px;top:-74px;border-radius:50%;box-shadow:0 0 0 10px #283d1214,0 0 0 22px #283d1214,0 0 0 34px #283d1214;z-index:-1}
+#count{font:bold 12px var(--mono)}
+#topic{display:block;font-size:24px;letter-spacing:-1px;margin:7px 0}
+#copy{font:14px/1.36 Arial,sans-serif}
+.choices{display:grid;gap:3px;margin-top:10px}
+.choices button{display:flex;align-items:center;gap:11px;border-radius:10px;min-height:42px;color:#e5ebe6;padding:8px 11px;font:bold 14px Arial}
+.choices svg{width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linejoin:round;stroke-linecap:round;color:var(--lime)}
+.choices button:after{content:"›";margin-left:auto;color:#9da79f;font-size:18px}
+.choices button:hover{background:#282e2b}
+.choices button[aria-pressed=true]{background:#303e29;color:var(--lime)}
+.choices [aria-pressed=true]:after{content:"✓";color:inherit;font-size:14px}
+.choices button:focus-visible{outline:2px solid white}
 .bar{margin:16px auto 0;height:3px;width:74px;border-radius:5px;background:#ddd}
 figcaption{position:absolute;bottom:15px;text-align:center;font-size:10px;color:#ced8ca}
-.callout{position:absolute;right:2%;top:32%;background:#f4f8f2;color:#171d19;box-shadow:0 10px 28px #030c062f;display:flex;align-items:center;gap:10px;border-radius:16px;padding:14px 17px;font-size:13px;line-height:1.4;pointer-events:none}
-.callout b{display:block;font-size:17px;letter-spacing:-.5px}
-.callout svg{background:#d7f7af;padding:8px;border-radius:50%}
 .block{border-top:1px solid var(--line);padding:38px 0}
 .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
 article{padding:34px;border:1px solid var(--line);background:var(--card);border-radius:22px}
@@ -93,14 +87,14 @@ footer{padding:26px 0;font-size:14px;border-top:1px solid var(--line)}
 .skip{position:absolute;top:-100px;background:var(--card);padding:12px}
 .skip:focus{top:0}
 @media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}.btn,article{transition:transform .2s}.btn:hover,article:hover{transform:translateY(-3px)}}
-@media(max-width:1190px){.callout{display:none}#compact{display:block;font-size:12px;color:var(--lime)}}@media(max-width:1050px){.wrap{width:91%}.hero{gap:3%}nav{gap:22px}.btn{padding:13px 16px}}
+@media(max-width:1050px){.wrap{width:91%}.hero{gap:3%}nav{gap:22px}.btn{padding:13px 16px}}
 @media(max-width:800px){.hero,.grid{grid-template-columns:1fr;gap:38px}.hero,.block{padding:28px 0}.contact{align-items:flex-start;flex-direction:column}.contact .actions{margin:0}#about .grid{gap:12px}article{padding:24px}figure{min-height:540px}.hero h1{font-size:clamp(70px,16vw,100px)}.wrap{width:89%}.lead{max-width:35ch}nav{gap:18px}.brand{font-size:18px}}
 @media(max-width:590px){header{height:auto;flex-wrap:wrap;gap:12px;padding:16px 0}nav{order:3;width:100%;justify-content:space-between;font-size:14px}.actions{gap:10px}.btn{font-size:14px;gap:9px;padding:13px}.location{font-size:13px}.kicker{font-size:11px}.phone{transform:rotate(-3deg) translateY(-8px)}.hero{gap:28px}footer{font-size:12px;gap:12px}}
 @media(max-width:350px){.phone{transform:translateY(-10px) scale(.91)}figure{min-height:500px}.location time{display:none}.actions .btn{flex:1 0 100%}}
 @media print{header,figure,.actions,.skip,footer{display:none}.hero,.grid,.contact{display:block}.block,.hero,article{padding:12px 0}h1,h2,h3{font-size:24pt;margin:8px 0}body{--ink:black;--soft:#222;--accent:#264c13;--card:white;--bg:white}.contact .actions,.contact a{display:block}.contact a:after{content:attr(href);margin-left:12px}}
 
-/* The phone and web layouts share the same sample data and controls. */
-figure{grid-template-columns:100%;container-type:inline-size;min-height:605px;padding-bottom:62px}
+/* The phone and web layouts share the same skill descriptions and controls. */
+figure{grid-template-columns:100%;container-type:inline-size;min-height:652px;padding-bottom:62px}
 .viewbar{display:flex;align-items:center;gap:4px;position:absolute;bottom:36px;padding:4px;border-radius:24px;background:#0b100ef5;border:1px solid #424c42}
 .viewbar button{display:flex;align-items:center;justify-content:center;gap:7px;font-size:13px;font-weight:600;color:#e7eee9;padding:7px 14px;border-radius:24px;min-height:34px}
 .viewbar button[aria-pressed=true]{background:var(--lime);color:#111911}
@@ -117,25 +111,17 @@ figcaption{bottom:10px}
 .browserbar span{margin:auto;padding-right:30px}
 .web :is(.phonehead,.tx,.browserbar,.activity){grid-column:1/-1}
 .web .phonehead{margin:16px 0}
-.web .balance{padding:15px 12px}
-.web .balance strong{font-size:clamp(18px,4.5cqw,25px)}
-.web .balance span{font-size:10px}
-.web .chartbox{margin:0;min-width:0}
-.web .chart{display:block;margin:6px 0}
-.web #compact{display:block;font-size:12px;color:var(--lime)}
-.web .activity{display:block;font-size:13px;font-weight:bold;margin:19px 0 10px}
-.web .tx{padding-top:10px}
-.web .tx:after{content:"Completed";font-size:10px;color:var(--lime);margin-left:8px}
-@container(max-width:428px){
+.web .phone{grid-template-columns:minmax(0,1.15fr) minmax(180px,1fr)}
+.web #detail{align-self:stretch;display:flex;flex-direction:column;justify-content:center}
+.web .choices{margin:0}
+@container(max-width:470px){
 .web .phone{grid-template-columns:1fr;padding-bottom:12px}
-.web .balance{padding:10px 14px}
-.web .balance span{display:none}
-.web .balance strong{font-size:22px;margin:4px 0}
-.web .chartbox{margin:12px 0 0}
-.web .chart{height:94px}
-.web .activity{margin:10px 0}
-.web .phonehead{margin:9px 0}
+.web .phonehead{margin:10px 0}
+.web #detail{min-height:147px}
+.web .choices{margin-top:8px}
 }
+@container(max-width:345px){.phone:not(.web .phone){transform:rotate(-2deg) scale(.95)}}
+@media print{#demo-note{display:none}}
 @media(prefers-reduced-motion:no-preference){
 @keyframes arrive{from{opacity:.15;translate:0 12px}}
 .arrive{animation:arrive .45s ease-out}
@@ -167,7 +153,7 @@ figcaption{bottom:10px}
 @media print{.section-label,.award small{font-size:14pt;color:#264c13}}
 #credentials .grid{row-gap:0;column-gap:46px}
 @media(max-width:940px){nav{gap:14px;font-size:14px}}
-@media(max-width:800px){header{height:auto;flex-wrap:wrap;gap:12px;padding:16px 0}nav{order:3;width:100%;justify-content:space-between;flex-wrap:wrap}figure{min-height:600px}.timeline{margin-bottom:0}.credential{gap:13px}}
+@media(max-width:800px){header{height:auto;flex-wrap:wrap;gap:12px;padding:16px 0}nav{order:3;width:100%;justify-content:space-between;flex-wrap:wrap}figure{min-height:644px}.timeline{margin-bottom:0}.credential{gap:13px}}
 @media(max-width:490px){nav{font-size:13px;gap:8px}.brand{font-size:18px}.award{padding:24px}}
 @media print{.award{background:white;color:black}.award p,.award small{color:black}.credential,.award,.timeline{break-inside:avoid}}
 .showcase{min-width:0}
@@ -192,33 +178,28 @@ figcaption{bottom:10px}
 <div class="actions"><a href="#work" class="btn primary">Explore my work <span aria-hidden="true">↓</span></a><a class="btn" href="https://www.linkedin.com/in/omkar-papade1/">LinkedIn ↗</a></div>
 <div class="location"><svg width="17" height="18" viewBox="0 0 16 20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M8 19Q1 11 1 8a7 7 0 1 1 14 0Q15 11 8 19Z"/><circle cx="8" cy="8" r="2.4"/></svg>Pune region, India <time id="clock"></time></div>
 </div>
-<div class="showcase" id="demo"><figure aria-label="Personal study tracker demo with fictional data" aria-describedby="demo-note">
+<div class="showcase" id="demo"><figure aria-label="Skills in action" aria-describedby="demo-note">
 <div class="ring"></div>
 <div class="phone">
-<div class="browserbar" aria-hidden="true"><i></i><i></i><i></i><span>Learning dashboard</span></div>
+<div class="browserbar" aria-hidden="true"><i></i><i></i><i></i><span>omkar / skills</span></div>
 <div class="status row" aria-hidden="true">9:41<i></i><svg width="32" height="12" fill="white"><path d="M1 10V7h2v3zm4 0V5h2v5zm4 0V3h2v7zm4 0V1h2v9z"/><rect x="19" y="2" width="12" height="8" rx="2"/></svg></div>
-<div class="phonehead row">Study tracker <span class="avatar">OP</span></div>
-<div class="balance"><div>Today’s focus</div><strong>94 min</strong><span>Study time</span></div>
-<div class="chartbox">
-<div class="row"><b>Focus <span id="compact"></span></b><div class="switch" role="group" aria-label="Demo study time period"><button aria-label="Last 7 days" aria-pressed="true">7D</button><button aria-label="Last 30 days" aria-pressed="false">30D</button></div></div>
-<svg class="chart" role="img" aria-label="Example study time for the last seven days" viewBox="0 0 220 85">
-<defs><linearGradient id="fill" x2="0" y2="1"><stop stop-color="#c1fb69" stop-opacity=".45"/><stop offset="1" stop-color="#c1fb69" stop-opacity="0"/></linearGradient></defs>
-<path d="M0 20H220M0 46H220M0 72H220" stroke="#343b3f" stroke-dasharray="4 4"/>
-<path id="area" fill="url(#fill)"/><path id="line" fill="none" stroke="#c1fb69" stroke-width="3" stroke-linejoin="round"/><circle id="end" r="4" fill="#c1fb69" cx="215"/>
-</svg>
-<div class="legend"><span id="start">6 days ago</span><span>Today</span></div>
+<div class="phonehead row">Skills in action <span class="avatar">OP</span></div>
+<div id="detail" aria-live="polite" aria-atomic="true"><div id="count">01 / 05</div><strong id="topic">Backend</strong><div id="copy">I adapt the logic behind each screen to match the rules for a customer request.</div></div>
+<div class="choices" role="group" aria-label="Explore my skills"><button aria-pressed="true" aria-controls="detail" data-copy="I adapt the logic behind each screen to match the rules for a customer request."><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 6L2 12L8 18M16 6L22 12L16 18M14 3L10 21"/></svg><span>Backend</span></button>
+<button aria-pressed="false" aria-controls="detail" data-copy="I adjust SQL queries to retrieve and update the information a feature needs."><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6a9 4 0 1 0 18 0a9 4 0 1 0 -18 0M3 6V18a9 4 0 0 0 18 0V6M3 12a9 4 0 0 0 18 0"/></svg><span>Database</span></button>
+<button aria-pressed="false" aria-controls="detail" data-copy="I adapt screens and forms so customers can complete tasks on a phone or desktop."><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4H21V20H3Z M3 9H21 M9 9V20"/></svg><span>Frontend</span></button>
+<button aria-pressed="false" aria-controls="detail" data-copy="I configure Android and iOS apps to display the same customized web experience."><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 2H17Q19 2 19 4V20Q19 22 17 22H7Q5 22 5 20V4Q5 2 7 2ZM10 18H14"/></svg><span>Mobile</span></button>
+<button aria-pressed="false" aria-controls="detail" data-copy="I work with clients and project teams to turn customer needs into clear steps on screen."><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4H21V17H10L5 21V17H3ZM7 9H17M7 13H13"/></svg><span>Requirements</span></button>
 </div>
-<div class="activity">Recent activity</div><div class="tx row"><svg width="32" height="32" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.7"><path d="M8 5 2 12l6 7m8-14 6 7-6 7M14 3l-4 18"/></svg>Coding practice <b>94 min</b></div>
 <div class="bar"></div>
 </div>
-<div class="callout" aria-live="polite"><svg width="36" height="36" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" fill="none"><path d="M4 17 17 4M5 4h12v12"/></svg><div><span id="period">7-day total</span><b id="total">7h 00m</b></div></div>
-<div class="viewbar" role="group" aria-label="Demo screen">
+<div class="viewbar" role="group" aria-label="Screen layout">
 <button id="mobile" aria-pressed="true"><svg viewBox="0 0 20 20" aria-hidden="true"><rect x="5" y="1" width="10" height="18" rx="2"/><path d="M8 16h4"/></svg>Mobile</button>
 <button id="web" aria-pressed="false"><svg viewBox="0 0 20 20" aria-hidden="true"><rect x="1" y="3" width="18" height="12" rx="2"/><path d="M10 15v3m-5 0h10"/></svg>Web</button>
 <button id="rotation" aria-label="Pause automatic switching"><svg viewBox="0 0 20 20" aria-hidden="true"><path class="pause" d="M5 3h4v14H5zm7 0h4v14h-4z"/><path class="play" d="M5 3 17 10 5 17Z"/></svg></button></div>
-<figcaption>Personal demo · Fictional data</figcaption>
+<figcaption>Personal portfolio · Skills in action</figcaption>
 </figure>
-<p id="demo-note">Study tracker · Independent portfolio project using fictional data. This demo is separate from my work at Oracle.</p></div>
+<p id="demo-note">Select a skill to see how I use it.</p></div>
 </section>
 <section class="block" id="work">
 <small class="section-label"><span aria-hidden="true">01</span>Work at Oracle</small>
@@ -300,28 +281,14 @@ const india=new Intl.DateTimeFormat('en-IN',{timeZone:'Asia/Kolkata',hour:'2-dig
 function clock(){get('clock').textContent='· '+india.format(new Date())+' IST'}
 clock();
 setInterval(clock,15000);
-const week=[28,67,39,81,52,59,94];
-const month=[39,31,26,49,41,73,57,68,39,28,38,56,52,92,72,78,26,44,12,68,24,32,45,...week];
-const buttons=document.querySelectorAll('.switch button');
-function plot(days){
- const n=days.length;
- const d=days.map((v,i)=>(i?'L':'M')+(5+210*i/(n-1)).toFixed(1)+' '+(82-v*.75).toFixed(1)).join(' ');
- get('area').setAttribute('d',d+'L215 85H5Z');
- get('line').setAttribute('d',d);
- get('end').setAttribute('cy',82-days[n-1]*.75);
- get('period').textContent=n+'-day total';
- const minutes=days.reduce((a,b)=>a+b,0);
- get('total').textContent=Math.floor(minutes/60)+'h '+String(minutes%60).padStart(2,'0')+'m';
- get('compact').textContent=get('total').textContent;
- get('start').textContent=(n-1)+' days ago';
- document.querySelector('.chart').setAttribute('aria-label','Sample study time over '+n+' days, total '+get('total').textContent);
- buttons.forEach((b,i)=>b.setAttribute('aria-pressed',String(i===Number(n===30))));
-}
-buttons[0].onclick=()=>plot(week);
-buttons[1].onclick=()=>plot(month);
-plot(week);
-
-// Keep the selected study time period as the screen changes.
+const buttons=document.querySelectorAll('.choices button');
+buttons.forEach((button,index)=>button.onclick=()=>{
+ buttons.forEach(b=>b.setAttribute('aria-pressed',String(b===button)));
+ get('count').textContent='0'+(index+1)+' / 05';
+ get('topic').textContent=button.querySelector('span').textContent;
+ get('copy').textContent=button.dataset.copy;
+ schedule();
+});
 const demo=document.querySelector('figure');
 const reduced=matchMedia('(prefers-reduced-motion: reduce)');
 let running=!reduced.matches, timer;
@@ -342,10 +309,10 @@ function pause(){running=false;schedule()}
 get('mobile').onclick=()=>{pause();screenView(false)};
 get('web').onclick=()=>{pause();screenView(true)};
 get('rotation').onclick=()=>{running=!running;schedule()};
-buttons.forEach(button=>{button.addEventListener('focus',pause);button.addEventListener('click',pause)});
 document.addEventListener('visibilitychange',schedule);
 reduced.addEventListener('change',pause);
 schedule();
 </script>
 </body>
 </html>
+
