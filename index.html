@@ -284,7 +284,7 @@ figure :focus-visible{outline-color:var(--tone)}
 </section>
 </main>
 <p class="wrap personal-note">I work at Oracle. The views and personal projects on this site are my own. I do not speak for Oracle or its clients.</p>
-<footer class="wrap"><span>© Omkar Papade</span><button id="print">Print profile</button><a href="#top">Back to top ↑</a></footer>
+<footer class="wrap"><span>© Omkar Papade</span><a href="#top">Back to top ↑</a></footer>
 <script>
 const get=id=>document.getElementById(id);
 const themes=get('theme');
@@ -303,7 +303,6 @@ themes.onchange=()=>{
  applyTheme(themes.value);
  try{localStorage.setItem('omkar-palette-v2',themes.value)}catch{}
 };
-get('print').onclick=()=>window.print();
 const india=new Intl.DateTimeFormat('en-IN',{timeZone:'Asia/Kolkata',hour:'2-digit',minute:'2-digit'});
 function clock(){get('clock').textContent='· '+india.format(new Date())+' IST'}
 clock();
