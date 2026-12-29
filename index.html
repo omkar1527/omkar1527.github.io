@@ -66,7 +66,34 @@ figure{max-width:510px;margin:auto;width:100%}
 label{padding:6px 9px;gap:4px}
 footer{flex-wrap:wrap;gap:12px}
 }
-@media print{header,figure,.actions,footer,.btn{display:none}.hero,.grid{display:block}section,.hero,article{padding:12px 0}h1,h1 em{display:inline;font-size:40px!important}h2,h3{font-size:26px}body,p,.hero p{font-size:11pt}.links .btn{display:block}.links a:after{content:attr(href);display:block}}
+
+@media screen{
+figure{position:relative}
+figure:before{content:'';position:absolute;inset:-10px -10px 22px;border:1px solid var(--line);border-radius:50% 50% 3px 3px / 44% 44% 3px 3px;pointer-events:none}
+figcaption{margin-top:20px}
+nav a{position:relative}
+nav a:after{content:'';position:absolute;bottom:-5px;left:0;right:0;height:2px;background:var(--a);transform:scaleX(0);transform-origin:left}
+nav a:hover{text-decoration:none}
+nav a:hover:after,nav a:focus-visible:after{transform:scaleX(1)}
+#work .grid{gap:24px}
+#work article{padding:0 0 28px;overflow:hidden;border:1px solid var(--line);border-radius:18px;background:color-mix(in srgb,var(--bg),var(--hill) 5%)}
+#work article>:not(svg){display:block;margin-inline:clamp(20px,3vw,36px)}
+.scene{display:block;width:100%;margin-bottom:26px;background:color-mix(in srgb,var(--sky),var(--bg) 38%);color:var(--deep)}
+#work article:nth-child(2) .scene{background:color-mix(in srgb,var(--hill),var(--bg) 65%)}
+#skills .tags span{background:color-mix(in srgb,var(--bg),var(--sky) 24%)}
+#contact{background:var(--deep);color:#fff6e8;padding:clamp(26px,5vw,68px);border-radius:20px;margin-top:40px}
+#contact :is(em,.eyebrow,a:hover){color:var(--sky)}
+#contact .btn{background:var(--sky);color:var(--deep)}
+@media(max-width:460px){.actions{gap:13px;font-size:13px}.actions .btn{padding:12px 14px}figure{width:96%}.links{gap:14px}}
+@media(prefers-reduced-motion:no-preference){
+html{scroll-behavior:smooth}
+.btn,nav a:after,#work article{transition:transform .25s ease}
+.btn:hover,#work article:hover{transform:translateY(-4px)}
+.birds{animation:glide 7s ease-in-out infinite alternate}
+@keyframes glide{to{transform:translate(15px,-6px)}}
+}
+}
+@media print{.scene{display:none}header,figure,.actions,footer,.btn{display:none}.hero,.grid{display:block}section,.hero,article{padding:12px 0}h1,h1 em{display:inline;font-size:40px!important}h2,h3{font-size:26px}body,p,.hero p{font-size:11pt}.links .btn{display:block}.links a:after{content:attr(href);display:block}}
 </style>
 </head>
 <body id="top">
@@ -80,8 +107,8 @@ footer{flex-wrap:wrap;gap:12px}
 <div>
 <div class="eyebrow">Staff Consultant at Oracle</div>
 <h1>Omkar <em>Papade.</em></h1>
-<p>I build digital banking software for the web, Android and iOS with Oracle Banking Digital Experience (OBDX).</p>
-<div class="actions"><a class="btn" href="#work">Explore my work <span aria-hidden="true">↓</span></a><a href="https://www.linkedin.com/in/omkar-papade1/">LinkedIn ↗</a></div>
+<p>I build web and mobile banking apps with Oracle Banking Digital Experience (OBDX).</p>
+<div class="actions"><a class="btn" href="#work">Explore my work <span aria-hidden="true">↓</span></a><a href="https://www.linkedin.com/in/omkar-papade1/">LinkedIn ↗</a><a href="https://github.com/omkar1527">GitHub ↗</a></div>
 <div class="location"><svg width="16" height="18" viewBox="0 0 16 20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M8 19Q1 11 1 8a7 7 0 1 1 14 0Q15 11 8 19Z"/><circle cx="8" cy="8" r="2.4"/></svg>Pune Division, Maharashtra, India</div>
 </div>
 <figure>
@@ -93,7 +120,7 @@ footer{flex-wrap:wrap;gap:12px}
 </defs>
 <path fill="var(--sky)" d="M0 0H520V556H0Z"/>
 <circle cx="214" cy="207" r="83" fill="var(--bright)"/>
-<g fill="none" stroke="var(--deep)" stroke-width="2.5"><path d="M278 134q12 -2 18 6q2 -11 15 -15M249 113q9 0 13 5q3 -8 11 -10M312 162q8 -1 13 5q3 -9 12 -11"/></g>
+<g class="birds" fill="none" stroke="var(--deep)" stroke-width="2.5"><path d="M278 134q12 -2 18 6q2 -11 15 -15M249 113q9 0 13 5q3 -8 11 -10M312 162q8 -1 13 5q3 -9 12 -11"/></g>
 <path fill="var(--hill)" d="M0 230Q109 203 204 269Q345 186 520 205V400H0"/>
 <path fill="var(--bright)" d="M0 230Q145 245 253 316Q375 251 520 255V421H0"/>
 <path fill="var(--deep)" d="M0 285Q90 255 238 314Q351 294 520 290V328H0"/>
@@ -111,15 +138,25 @@ footer{flex-wrap:wrap;gap:12px}
 <path fill="var(--hill)" d="M0 504L125 487L140 502L0 521ZM0 534L157 518L172 532L0 551ZM520 500L413 475L390 492L520 522ZM520 538L373 504L349 522L504 556H520Z"/>
 <path d="M0 0H520V556H0Z" filter="url(#paper)" opacity=".26" style="mix-blend-mode:multiply"/>
 </svg>
-<figcaption><span>Fig. 01 &nbsp; / &nbsp; The crossing</span><span>OP ✳</span></figcaption>
+<figcaption><span>The crossing</span><span>✳</span></figcaption>
 </figure>
 </section>
 <section id="work">
 <div class="eyebrow">01 / Work at Oracle</div>
 <h2>Digital banking <em>in practice.</em></h2>
 <div class="grid">
-<article><small>Web &amp; platform</small><h3>Behind the screen</h3><p>When a bank needs a feature to work differently, I discuss the requirements with clients and the project team. I then customize the OBDX screens, backend logic and database components involved.</p></article>
-<article><small>Android &amp; iOS</small><h3>Mobile banking</h3><p>In OBDX Mobile Workspace, I adapt screens and features for Android and iOS. I pay attention to how each screen leads to the next so customers can follow the steps of a banking task.</p></article>
+<article><svg class="scene" viewBox="0 0 520 180" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="190" cy="100" r="78" stroke="none" fill="var(--bright)"/>
+<path d="M0 148Q90 105 174 149T350 146T540 135V190H0Z" fill="var(--hill)" stroke="none"/>
+<path d="M0 167Q70 123 179 172T380 155T540 149V190H0Z" fill="var(--deep)" stroke="none"/>
+<rect x="151" y="43" width="223" height="153" rx="10" fill="var(--bg)" stroke-width="5"/><path d="M152 66H373M165 55h1m9 0h1m9 0h1"/><rect x="167" y="81" width="74" height="44" rx="6" stroke="none" fill="var(--bright)"/><path d="M178 94h29m-29 18h11m7 0h10" stroke="white"/><path d="M168 139h74m-74 12h44m51 5h94M265 126l23-23 21 8 41-29" /><path d="M267 148v-9m21 9v-30m21 30v-22m21 22v-35m21 35v-48" stroke="var(--bright)" stroke-width="9"/>
+</svg><small>Web &amp; platform</small><h3>Web banking</h3><p>I work with banks and project teams to understand what a feature needs to do. Then I adapt the interface, backend logic and database components that make it work.</p></article>
+<article><svg class="scene" viewBox="0 0 520 180" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="322" cy="100" r="78" stroke="none" fill="var(--bright)"/>
+<path d="M0 148Q90 105 174 149T350 146T540 135V190H0Z" fill="var(--hill)" stroke="none"/>
+<path d="M0 167Q70 123 179 172T380 155T540 149V190H0Z" fill="var(--deep)" stroke="none"/>
+<g transform="rotate(9 260 112)"><rect x="206" y="17" width="108" height="207" rx="19" fill="var(--bg)" stroke-width="6"/><path d="M246 28h28"/><rect x="218" y="47" width="84" height="49" rx="8" stroke="none" fill="var(--bright)"/><path d="M228 61h28m-28 20h13m6 0h13" stroke="white"/><path d="M222 115h73m-73 15h41m-41 15h65"/></g><circle cx="316" cy="103" r="23" fill="var(--sky)"/><path d="m306 103 7 7 14-15"/>
+</svg><small>Android &amp; iOS</small><h3>Mobile banking</h3><p>I customize Android and iOS screens in OBDX Mobile Workspace. I focus on what customers see at each step and how easily they can move to the next one.</p></article>
 </div>
 </section>
 <section id="skills">
